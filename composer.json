@@ -5,6 +5,7 @@
     "homepage": "https://github.com/jeffersongoncalves/jira-cli",
     "type": "project",
     "license": "MIT",
+    "abandoned": true,
     "support": {
         "issues": "https://github.com/jeffersongoncalves/jira-cli/issues",
         "source": "https://github.com/jeffersongoncalves/jira-cli"
